@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>List and Table Assignment</title>
+    <style>
+        body { font-family: Tahoma, Arial, sans-serif; line-height: 1.7; }
+        ol { font-weight: bold; }
+        section { max-width: 780px; margin: 40px auto; }
+        h1, h2 { text-align: center; }
+        div { overflow-x: auto; }
+        table { width: 100%; text-align: center; border: 2px outset #aaa; }
+        th, td { padding: 2px; white-space: nowrap; }
+        th { background-color: #ffcc99; border: 1px solid black; }
+        td { background-color: #0033cc; color: white; }
+        .english { background-color: red; }
+        .maths { background-color: #804040; }
+        .myanmar { background-color: #8000ff; }
+        .lunch { background-color: aqua; color: black; }
+        p { margin: 25px 15px; }
+    </style>
+</head>
+<body>
+    <strong>Himalaya Mall</strong>
+    <ol type="A">
+        <li>Ground Floor
+            <ol>
+                <li>Bigbazzar
+                    <ol type="a">
+                        <li>FoodBazar</li>
+                        <li>MobileBazar
+                            <ol>
+                                <li>Instrument</li>
+                                <li>Repairing</li>
+                            </ol>
+                        </li>
+                        <li>ClothsBazar</li>
+                        <li>FurnitureBazar</li>
+                    </ol>
+                </li>
+                <li>Dollar Shop</li>
+            </ol>
+        </li>
+        <li>First Floor
+            <ol>
+                <li>Pantaloons</li>
+                <li>TATA</li>
+                <li>Siyaram
+                    <ol type="i">
+                        <li>Women's ware</li>
+                        <li>Men's ware</li>
+                    </ol>
+                </li>
+            </ol>
+        </li>
+        <li>Second Floor
+            <ol>
+                <li>Sankalp</li>
+                <li>Coconut</li>
+                <li>Toxic
+                    <ol type="A">
+                        <li>Dance floor</li>
+                        <li>Cyclone</li>
+                    </ol>
+                </li>
+                <li>Yash Cybercafe</li>
+            </ol>
+        </li>
+        <li>Third Floor
+            <ol>
+                <li>Sankalp
+                    <ol>
+                        <li>Screen 1<sup>st</sup></li>
+                        <li>Screen 2<sup>nd</sup></li>
+                    </ol>
+                </li>
+            </ol>
+        </li>
+    </ol>
+
+    <hr>
+    <section>
+        <h1>Computer University</h1>
+        <h2>Time Table for First Year Students</h2>
+        <div>
+            <table>
+                <tr>
+                    <th>Day</th>
+                    <th>8:00-8:45</th>
+                    <th>8:45-9:30</th>
+                    <th>9:30-10:15</th>
+                    <th>10:15-11:00</th>
+                    <th>11:00-11:45</th>
+                    <th>11:45-1:00</th>
+                    <th>1:00-1:45</th>
+                    <th>1:45-2:30</th>
+                </tr>
+                <tr>
+                    <td>Monday</td>
+                    <td colspan="2">101</td>
+                    <td colspan="2" class="english">English</td>
+                    <td class="lunch">lunch</td>
+                    <td colspan="2" class="maths">Maths</td>
+                    <td class="myanmar">Myanmar</td>
+                </tr>
+                <tr>
+                    <td>Tuesday</td>
+                    <td rowspan="2">102</td>
+                    <td colspan="2" class="maths">Maths</td>
+                    <td class="myanmar">Myanmar</td>
+                    <td class="lunch">lunch</td>
+                    <td colspan="2">103</td>
+                    <td>104</td>
+                </tr>
+                <tr>
+                    <td>Wednesday</td>
+                    <td class="english">English</td>
+                    <td colspan="2">101</td>
+                    <td class="lunch">lunch</td>
+                    <td colspan="2">104</td>
+                    <td class="english">English</td>
+                </tr>
+                <tr>
+                    <td>Thursday</td>
+                    <td rowspan="2" class="myanmar">Myanmar</td>
+                    <td colspan="2">103</td>
+                    <td>Lab</td>
+                    <td class="lunch">lunch</td>
+                    <td colspan="2">102</td>
+                    <td class="english">English</td>
+                </tr>
+                <tr>
+                    <td>Friday</td>
+                    <td>104</td>
+                    <td colspan="2">Lab</td>
+                    <td class="lunch">lunch</td>
+                    <td colspan="2">101</td>
+                    <td>103</td>
+                </tr>
+            </table>
+        </div>
+        <p>
+            101 - Introduction to Computer System (Daw Myo Myo)<br>
+            102 - Digital (Daw Nilar)<br>
+            103 - Information Systems (U Naing Win)<br>
+            104 - Computer Programming (U Mg Mg)<br>
+            Myanmar (Daw Win Win)<br>
+            English (Daw Soe Soe)<br>
+            Maths (Daw Ei Mon)
+        </p>
+    </section>
+</body>
+</html>
