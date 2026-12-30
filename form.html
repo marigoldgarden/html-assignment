@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Account Creation</title>
+  <style>
+    body { font: 16px/1.5 Tahoma, Arial, sans-serif; margin: 8px; }
+    h1 { font-size: 30px; margin: 20px 0 30px; }
+    form {
+      display: grid;
+      grid-template-columns: 102px minmax(0, 360px);
+      gap: 12px 10px;
+      align-items: center;
+    }
+    form > label { text-align: right; }
+    .required::before { content: "*"; color: red; }
+    input, textarea, select { box-sizing: border-box; max-width: 100%; }
+    input:not([type="checkbox"]), textarea {
+      width: 100%;
+      height: 22px;
+      border: 1px solid #a6aab7;
+    }
+    input.short { max-width: 245px; }
+    input[type="password"] { max-width: 190px; }
+    textarea { height: 78px; }
+    select { width: 175px; }
+    .right { grid-column: 2; }
+    .phone {
+      display: grid;
+      grid-template-columns: 1fr auto 0.9fr auto 1.7fr;
+      gap: 10px 4px;
+      align-items: center;
+      font-size: 15px;
+    }
+    .phone input { min-width: 0; }
+    .terms { font: bold 16px "Times New Roman", serif; }
+    button { margin-right: 10px; padding: 2px 9px; }
+    #terms { display: none; }
+    #terms:target { display: block; }
+    @media (max-width: 490px) {
+      form { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+      form > label { text-align: left; }
+      .right { grid-column: 1; } .yourphone { display: none; }
+      br { display: none; }
+      h1 { font-size: 24px; }
+      .phone { font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Register - Create Account</h1>
+  <form autocomplete="off" onsubmit="return false">
+    <label class="required" for="name">Your Name</label>
+    <input class="short" type="text" id="name" required>
+
+    <label class="required" for="email">E-Mail ID</label>
+    <input type="email" id="email" required>
+
+    <label class="required" for="alternate">Alternate <br>E-Mail ID</label>
+    <input type="email" id="alternate" required>
+
+    <div class="right phone">
+      <label for="countryCode">Country Code</label> -
+      <label for="cityCode">City Code</label> -
+      <label for="phone">Phone Number</label>
+    </div>
+    <label for="phone" class="yourphone">Your Phone</label>
+    <div class="phone">
+      <input type="tel" id="countryCode"> -
+      <input type="tel" id="cityCode"> -
+      <input type="tel" id="phone">
+    </div>
+
+    <label for="mobile">Mobile Phone</label>
+    <input class="short" type="tel" id="mobile">
+
+    <label class="required" for="address">Your Postal <br>Address</label>
+    <textarea id="address" required></textarea>
+
+    <label class="required" for="country">Country</label>
+    <select id="country" required>
+      <option value="">----------Select One----------</option>
+      <option>Myanmar</option>
+      <option>Finland</option>
+      <option>Italy</option>
+      <option>Thailand</option>
+      <option>Malaysia</option>
+      <option>Other</option>
+    </select>
+
+    <label class="required" for="password">Password</label>
+    <input type="password" id="password" autocomplete="new-password" required>
+
+    <label class="required" for="repeat">Re - Enter <br>Password</label>
+    <input type="password" id="repeat" autocomplete="new-password" required>
+
+    <div class="right terms">
+      <input type="checkbox" id="accept" required>
+      <label for="accept">I accept the</label> <a href="#terms">Terms of Use</a>
+    </div>
+    <div class="right">
+      <button type="submit">Continue &gt;&gt;</button>
+      <button type="reset">Reset</button>
+    </div>
+    <output class="right" id="message"></output>
+    <p class="right" id="terms">Classroom demo. Use sample information only. No account is created.</p>
+  </form>
+  <script>
+    const form = document.querySelector("form");
+    const message = document.getElementById("message");
+    form.onsubmit = function(event) {
+      event.preventDefault();
+      if (document.getElementById("password").value !== document.getElementById("repeat").value) {
+        message.textContent = "Passwords do not match.";
+      } else {
+        message.textContent = "Form complete. This demo does not create an account.";
+      }
+    };
+  </script>
+</body>
+</html>
