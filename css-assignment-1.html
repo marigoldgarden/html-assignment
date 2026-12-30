@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ABC, Inc. Year End Budget Summary</title>
+    <style>
+        body {
+            font-family: Verdana, sans-serif;
+            font-size: medium;
+            color: black;
+            background-color: #ffffcc;
+            margin: 0;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: Georgia, serif;
+        }
+
+        h1 {
+            font-size: xx-large;
+            color: #990000;
+        }
+
+        .income { background-color: #0ff; }
+        .expenses { background-color: #f0f; }
+        .profit { background-color: #f00; }
+
+        li {
+            display: inline;
+            border: medium double black;
+            list-style-type: none;
+            margin: 5px;
+            padding: 10px 20px 10px 20px;
+            white-space: nowrap;
+        }
+
+        p:first-letter {
+            font-size: 36px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 760px) {
+            ul { line-height: 3; padding-left: 10px; }
+        }
+    </style>
+</head>
+<body>
+    <h1>ABC, Inc. Year End Budget Summary</h1>
+    <p>ABC, Inc. offers:</p>
+    <ul>
+        <li>Great service!</li>
+        <li>Wonderful people!</li>
+        <li>Fantastic atmosphere!</li>
+    </ul>
+
+    <p>This is the budget summary for ABC, Inc. In the Year 2005, we had an
+        <span class="income">income of $74,935</span>. We had
+        <span class="expenses">expenses of $41,167</span>. This allowed us to have a
+        <span class="profit">profit of $33,768</span>.</p>
+
+    <p>In 2000, we had an <span class="income">income of $50,123</span>. We had
+        <span class="expenses">expenses of $30,796</span>. This allowed us to have a
+        <span class="profit">profit of $19,327</span>.</p>
+
+    <p>In 1995, we had an <span class="income">income of $35,182</span> and
+        <span class="expenses">expenses of $29,772</span>, for a total
+        <span class="profit">profit of $5,410</span>.</p>
+
+    <p>In 1990, we had an <span class="income">income of $20,031</span> and
+        <span class="expenses">expenses of $19,271</span>, for a total
+        <span class="profit">profit of $760</span>.</p>
+
+    <p>As you can see, we are constantly growing. As we move further into the 21st century,
+        at ABC, Inc. we think the future is bright!</p>
+</body>
+</html>
